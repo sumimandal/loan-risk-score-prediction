@@ -38,7 +38,7 @@ The dataset is not included. To run the notebook, download the data and change t
 
 ## Tools
 
-Python, pandas, scikit-learn, statsmodels, seaborn, Plotly, Google Colab
+Python, pandas, scikit-learn, statsmodels, seaborn, Plotly, Google Colab, Jupyter Notebook
 
 ## Data source
 
