@@ -2,8 +2,6 @@
 
 This project compares four regression models for predicting a loan applicant's financial risk score. It uses 20,000 synthetic loan records from Kaggle.
 
-I wrote the code for this project. It was submitted as a team assignment for the MSc Business Analytics at Dublin Business School (2025), and is shared with my teammates' agreement.
-
 ## Results
 
 | Model | Training R² | Test R² |
